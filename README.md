@@ -81,7 +81,7 @@ D8| GPIO15	| SPI CS, Boot Select	| Internal pull-DOWN. Must be LOW at boot |	Yes
 A0 |ADC0	| Analog Input (0-1.0V)	| N/A. Max input is 1.0V (3.3V on some V3 boards with divider) |	Yes (Check board voltage divider) |
 SD1/CMD	| GPIO8 / 11	| SDIO / Flash SPI | Used internally for SPI flash memory on ESP-12E/F |	No (Will crash board) |
 
-## Testad kod
+## Testad och fungerande kod
 
 ```cpp
 /** Library DHT11 by Dhruba Saha **/
