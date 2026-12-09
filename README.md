@@ -2,7 +2,7 @@
 
 Temperatur/luftfuktighetsmätning med DHT11 och NodeMCU-12e
 
-![DHT11](https://github.com/johansundstrom/nodemcu-dht11/images/dht11_module_2.webp DHT11 pinout)
+![DHT11](https://github.com/johansundstrom/nodemcu-dht11/images/dht11_module_2.webp "DHT11 pinout")
 
 Anslutningar
 
