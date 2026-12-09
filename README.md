@@ -123,3 +123,9 @@ Anslutningar
 | D2 | Sense | Pin 2 |
 | GND |  | Pin 4 |
 
+
+## Körning
+
+Biblioteket upplevs lite rassligt, följande är mina resultat
+
+![DHT11](images/Screenshot 2026-12-09 121003.png "DHT11 pinout")
