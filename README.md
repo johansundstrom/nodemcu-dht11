@@ -4,7 +4,12 @@ Temperatur/luftfuktighetsmätning med DHT11 och NodeMCU-12e
 
 ## Val av anslutningsPin på NodeMCU
 
-När en sketch kompileras så länkas automatiskt en fil kallad *Arduino.h* in. I denna finns länk till en översättningstabell mellan Dx och GPIOx.
+När en sketch kompileras så länkas automatiskt en fil kallad *Arduino.h* in. I denna fil finns länk till ytterligare en fil som heter *pins_arduino.h* där en översättningstabell mellan Dx och GPIOx existerar. Av nedanstående framkommer att..
+
+* Anger man pin ```5``` (alltså ```GPIO5```) är detta anslutningspin ```D1``` på kortet
+* Anger man pin ```D1``` så är detta ```D1``` på kortet
+* Anger man ping ```GPIO5``` så blir detta fel elftersom det inte finns någon fördeklarerad variabel vid namn ```GPIO5```
+* Ta för vana att ange ```Dx``` för enkelhets skull
 
 ```cpp
 /*
