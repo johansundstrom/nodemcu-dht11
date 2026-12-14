@@ -4,6 +4,8 @@ Temperatur/luftfuktighetsmätning med DHT11 och NodeMCU-12e
 
 ## Val av anslutningsPin på NodeMCU
 
+Anslutningspinnarna på en NodeMCU (och andra modeller också) har två benämningar. En anslutning kan heta **GPIO16** eller **D0**. **GPIO16** är det riktiga hårdvarunumret i ESP-chippet. D0-numret är märkningen invid anslutningen på kortet. 
+
 När en sketch kompileras så länkas automatiskt en fil kallad *Arduino.h* in. I denna fil finns länk till ytterligare en fil som heter *pins_arduino.h* där en översättningstabell mellan Dx och GPIOx existerar. Av nedanstående framkommer att..
 
 * Anger man pin ```5``` (alltså ```GPIO5```) är detta anslutningspin ```D1``` på kortet
@@ -67,8 +69,6 @@ static const uint8_t D10  = 1;
 
 #endif /* Pins_Arduino_h */
 ```
-
-Anslutningspinnarna på en NodeMCU (och andra modeller också) har två benämningar. En anslutning kan heta **GPIO16** eller **D0**. **GPIO16** är det riktiga hårdvarunumret i ESP-chippet. D0-numret är märkningen invid anslutningen. 
 
 Använd inte vilka anslutningspinnar som helst, de kan användas för flera uppgifter.
 
