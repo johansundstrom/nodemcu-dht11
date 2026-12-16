@@ -10,7 +10,7 @@ När en sketch kompileras så länkas automatiskt en fil kallad *Arduino.h* in. 
 
 * Anger man pin ```5``` (alltså ```GPIO5```) är detta anslutningspin ```D1``` på kortet
 * Anger man pin ```D1``` så är detta ```D1``` på kortet
-* Anger man ping ```GPIO5``` så blir detta fel elftersom det inte finns någon fördeklarerad variabel vid namn ```GPIO5```
+* Anger man pin ```GPIO5``` så blir detta fel elftersom det inte finns någon fördeklarerad variabel vid namn ```GPIO5```
 * Ta för vana att ange ```Dx``` för enkelhets skull
 
 ```cpp
