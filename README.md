@@ -70,6 +70,8 @@ static const uint8_t D10  = 1;
 #endif /* Pins_Arduino_h */
 ```
 
+## Val av pin's i projekt
+
 Använd inte vilka anslutningspinnar som helst, de kan användas för flera uppgifter.
 
 | NodeMCU Label |	ESP8266 GPIO |	Primary Function | Boot Behavior & Internal Pulls |Safe for General I/O? |
